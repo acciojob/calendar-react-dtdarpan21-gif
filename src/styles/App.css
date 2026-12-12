@@ -1,12 +1,75 @@
-h1 {
-    color: #27aedb;
-    text-align: center;
-    }
-    
 
-button{
-    color: #27aedb;
-    text-align: center;
-    justify-content: center;
-    align-items: center;
+.calendar-container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.calendar-container h1 {
+  margin-bottom: 20px;
+}
+
+.calendar-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.calendar-controls select,
+.calendar-controls input {
+  padding: 8px;
+  font-size: 16px;
+}
+
+#year {
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.navigation button {
+  padding: 8px 15px;
+  cursor: pointer;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+}
+
+.navigation button:hover {
+  background-color: #0056b3;
+}
+
+#calendar {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#calendar th,
+#calendar td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+#calendar th {
+  background-color: #007bff;
+  color: white;
+}
+
+#calendar td {
+  height: 25px;
 }
